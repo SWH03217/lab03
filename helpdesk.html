@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="description" content="Helps new students at Swinburne" />
+        <meta name="keywords" content="Swinburne, students, help" />
+        <meta name="author" content="Hieu Le"  />
+        <a href="https://www.swin.edu.au"><img src="swin_logo.png"></a>
+        <h1>CWA Help Desk Appointment</h1>
+        <p>The Help Desk is located in ATC620. Open 10:30 to 19:00 Monday to Friday</p>
+        <p>Check Blackboard for when CWA tutors will be there.</p>
+    </head>
+
+    <body>
+        <form method="post" action="http://mercury.swin.edu.au/it000000/formtest.php">
+            <fieldset>
+                <legend>Student details</legend>
+
+                <p>
+                    <label for="studentid">Student ID</label>
+                    <input type="text" id="studentid" name="studentid" 
+                           pattern="[0-9]{7,10}" 
+                           title="Enter between 7 and 10 digits" required>
+                </p>
+                <p>
+                    <label for="givenname">Given Name</label>
+                    <input type="text" id="givenname" name="givenname"
+                           pattern="[A-Za-z]{2,15}" required>
+                    <label for="familyname">Family Name</label>
+                    <input type="text" id="familyname" name="familyname"
+                           pattern="[A-Za-z]{2,15}" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your unit</legend>
+
+                <p>
+                    <label for="10011">COS10011</label>
+                    <input type="radio" id="10011" name="unit" value="COS10011" required>
+                    <label for="60004">COS60004</label>
+                    <input type="radio" id="60004" name="unit" value="COS60004">
+                    <label for="60007">COS60007</label>
+                    <input type="radio" id="60007" name="unit" value="COS60007">
+                </p>
+                <p><label for="tutor">Your Tutor</label> 
+			        <select name="tutor" id="breed">
+				        <option value="">Please Select</option>			
+				        <option value="Le Van A">Le Van A</option>
+				        <option value="Nguyen Van B">Nguyen Van B</option>
+				        <option value="Tran Thi C">Tran Thi C</option>
+			        </select>
+		        </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Issue</legend>
+
+                <p>
+                    <label for="html">HTML</label> 
+				    <input type="checkbox" id="html" name="category[]" value="best" checked="checked"/>
+                </p>
+            </fieldset>
+        </form>
+    </body>
+</html>
